@@ -398,6 +398,12 @@ mod tests {
         assert_eq!(headers.get("X-API-Version").map(String::as_str), Some("v1"));
         assert!(headers.contains_key("Sunset"));
     }
+// Module declarations
+pub mod rate_limiting;
+pub mod distributed_limiting;
+pub mod ddos_protection;
+pub mod monitoring;
+
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
 use std::sync::Mutex;
